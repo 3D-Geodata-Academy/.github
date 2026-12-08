@@ -1,4 +1,16 @@
-# 3D Geodata Academy
+<p align="center">
+  <img src="assets/3dga-logo.png" alt="3D Geodata Academy logo" width="120">
+</p>
+
+<h1 align="center">3D Geodata Academy</h1>
+
+<p align="center">
+  <a href="https://learngeodata.eu"><img src="https://img.shields.io/badge/learngeodata.eu-courses-17a2b8" alt="learngeodata.eu"></a>
+  <a href="https://neurones3d.com"><img src="https://img.shields.io/badge/neurones3d.com-software-0f766e" alt="neurones3d.com"></a>
+  <a href="https://crates.io/crates/pointcloud-rs"><img src="https://img.shields.io/crates/v/pointcloud-rs.svg?label=pointcloud-rs" alt="pointcloud-rs on crates.io"></a>
+  <a href="https://orcid.org/0000-0001-6368-4399"><img src="https://img.shields.io/badge/ORCID-0000--0001--6368--4399-a6ce39" alt="ORCID"></a>
+  <a href="https://www.youtube.com/@FlorentPoux"><img src="https://img.shields.io/badge/YouTube-@FlorentPoux-red" alt="YouTube"></a>
+</p>
 
 **3D spatial AI and point cloud engineering, from Paris.** We teach engineers, surveyors and
 researchers to turn 3D scans into deliverables, and we build the software that does it:
